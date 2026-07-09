@@ -1,0 +1,26 @@
+# Build outputs
+build/
+**/build/
+managed_components/**/build/
+
+# ESP-IDF generated files
+sdkconfig.old
+dependencies.lock
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Codex workspace folders
+work/
+outputs/
+.agents/
+.codex/
